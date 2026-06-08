@@ -1,0 +1,4 @@
+/* Basic reset for page margins */
+* {
+  box-sizing: border-box;
+}
